@@ -8,6 +8,10 @@ Yapay zekânın Türkçe metinlerindeki kalıpları azaltan üç skill. Önem ş
 | `turkce-resmi` | E-posta, dilekçe, iş yazışması |
 | `turkce-teknik` | Makale, blog, README, akademik metin |
 
+## Diğer skill
+
+`calisma-sorusu-uretici`: Verilen konu anlatımından çalışma soruları üretir. Önce soru türünü ve zorluk derecesini sorar, soruları cevap anahtarıyla birlikte sade bir HTML dosyası olarak verir.
+
 ## Kurulum
 
 Repo linkini kullandığınız yapay zekâya verip "bu skill'leri kur" demeniz yeterli.
